@@ -28,7 +28,7 @@ Follow these steps to set up and run this project locally on your machine:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com
+git clone https://github.com/hemkhatri/django_learning
 cd django_learning
 ```
 
